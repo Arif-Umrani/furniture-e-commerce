@@ -1,1 +1,28 @@
-/*# sourceMappingURL=style.css.map */
+header {
+  background-color: #FBEBB5;
+}
+header .text-nav {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-left: 400px;
+}
+header .icon-nav {
+  margin-right: 100px;
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    background-color: #FBEBB5;
+  }
+  header .text-nav {
+    margin-left: 150px;
+  }
+}
+@media screen and (max-width: 576px) {
+  header .navbar-collapse {
+    position: absolute;
+  }
+  header .icon-nav {
+    margin-right: 0px;
+  }
+}/*# sourceMappingURL=style.css.map */

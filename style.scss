@@ -1,3 +1,4 @@
+// Color Variables
 $blackColor: #000000;
 $grayColor: #9F9F9F;
 $lightGray: #D9D9D9;
@@ -5,3 +6,47 @@ $white: #FFFFFF;
 $lightGrayf4: #F4F4F4;
 $lightYellow: #FBEBB5;
 $ashGray: #FFF9E5;
+
+// Font Sizes
+$text-16: 1rem;
+
+// Header Section
+header {
+  background-color: $lightYellow;
+  .text-nav {
+    font-size: $text-16;
+    font-weight: 700;
+    margin-left: 400px;
+  }
+  .icon-nav {
+    margin-right: 100px;
+  }
+}
+
+
+
+// --->> TABLET VIEW <<----
+@media screen and (max-width: 768px) {
+  // Header Section
+header {
+  background-color: $lightYellow;
+  .text-nav {
+    margin-left: 150px;
+
+  }
+}
+}
+
+
+// --->>DESKTOP TABLET VIEW <<----
+@media screen and (max-width: 576px) {
+  // Header Section
+  header {
+    .navbar-collapse {
+      position: absolute;
+    }
+    .icon-nav {
+      margin-right: 0px;
+    }
+}
+}

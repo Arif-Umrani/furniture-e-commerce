@@ -1,21 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Bootstrap Link Through NPM -->
-   <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
-   <!-- Css Local Link -->
-  <link rel="stylesheet" href="style.scss">
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+  <!-- Css Local Link -->
+  <link rel="stylesheet" href="style.css">
   <title>Furniture e-commerce</title>
 </head>
+
 <body>
-  <header>
+
+  <header class="header-section">
     <!-- Nav-Bar -->
-     <nav>
-      <a href="#">Home</a>
-      <a href="#"></a>
-     </nav>
+    <nav class="navbar navbar-expand-md navbar-light position-relative">
+      <div class="container d-flex icon-nav flex-md-row-reverse">
+        <div class="d-flex gap-4">
+          <a href="#"><img src="assets/icons/account_alert.png" alt="account alert"></a>
+          <a href="#"><img src="assets/icons/icons_search.png" alt="icon search"></a>
+          <a href="#"><img src="assets/icons/icons_heart.png" alt="icon heart"></a>
+          <a href="#"><img src="assets/icons/shopping_cart.png" alt="shopping cart"></a>
+        </div>
+        <div class="">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#textNavbar">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse text-nav" id="textNavbar">
+            <ul class="navbar-nav d-flex">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
   </header>
+
+
+  <!-- JavaScript include via NPM -->
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
 </body>
+
 </html>
